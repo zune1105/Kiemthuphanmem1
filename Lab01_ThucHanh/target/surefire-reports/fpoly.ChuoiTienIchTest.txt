@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: fpoly.ChuoiTienIchTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.156 s <<< FAILURE! -- in fpoly.ChuoiTienIchTest
+fpoly.ChuoiTienIchTest.testDemNguyenAm(String, int)[1] -- Time elapsed: 0.019 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3> but was: <2>
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:569)
+	at fpoly.ChuoiTienIchTest.testDemNguyenAm(ChuoiTienIchTest.java:27)
+
